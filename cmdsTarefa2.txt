@@ -13,3 +13,9 @@
    13  cd ../js
    14  touch ../css/style.css
    15  history > cmdsTarefa2.txt
+   16  git add .
+   17  git commit -m "2ª tarefa concluída: pastas js e css criadas."
+   18  git push
+   19  cd ..
+   20  rm js/cmdsTarefa2.txt 
+   21  history > cmdsTarefa2.txt
